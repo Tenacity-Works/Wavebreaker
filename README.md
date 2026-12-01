@@ -1,6 +1,6 @@
 # Wavebreaker
 
-**A fantasy action-survival roguelite by TenacityWorks.** Eight champions, forty signature runes, and five 15-minute stages—from Court of the Prince to haunted Mourning Hollow.
+**A fantasy action-survival roguelite by TenacityWorks.** Eight champions, forty signature runes, and six 15-minute stages—from Court of the Prince to the volcanic Infernal Mountains.
 
 ## Play
 
@@ -8,7 +8,15 @@
 - **[Windows downloads and release notes](https://github.com/Tenacity-Works/Wavebreaker/releases/latest)** — download the playable ZIP, extract all files, and launch `Wavebreaker.exe`. No Unity installation required.
 - **[Play in your browser on itch.io](https://tenacityworks.itch.io/wavebreaker)** — browser uploads and Windows releases may contain different update sets; see each build’s notes.
 
-## Recent development updates · 27 November 2026
+## Recent development updates · 1 December 2026
+
+- Court regular ranged enemies fire every **4 seconds**; Forest shamans fire **5 projectiles every 4 seconds**. Both pause their firing cooldowns outside camera view. Boss patterns are unchanged.
+- **Infernal Mountains** adds a sixth stage with lava streams, geysers, burnt trees, and magma enemies.
+- Defeat Mourning Hollow to unlock **Tier III power-ups**: attribute ranks 11–15 and a second purchasable Revival. Rerolls remain capped at 10.
+- Chiori’s Final Slash crosses obstacles and grants **1.25 seconds** of protection after the blink. Petalwake deals **45% basic attack damage per second**.
+- Elys has new ultimate splash artwork.
+
+### Earlier updates
 
 - Mourning Hollow: tombstones, dead trees, skeletons, zombies, necromancers, bone beasts, and frequent minibosses.
 - Refreshed champion artwork, Court terrain improvements, visible protective shields, and better-aligned auras.

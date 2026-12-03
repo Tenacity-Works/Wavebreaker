@@ -1,6 +1,6 @@
 # Wavebreaker
 
-**A fantasy action-survival roguelite by TenacityWorks.** Eight champions, forty signature runes, and six 15-minute stages—from Court of the Prince to the volcanic Infernal Mountains.
+**A fantasy action-survival roguelite by TenacityWorks.** Nine champions, forty-five signature runes, and six 15-minute stages—from Court of the Prince to the volcanic Infernal Mountains.
 
 ## Play
 
@@ -8,7 +8,17 @@
 - **[Windows downloads and release notes](https://github.com/Tenacity-Works/Wavebreaker/releases/latest)** — download the playable ZIP, extract all files, and launch `Wavebreaker.exe`. No Unity installation required.
 - **[Play in your browser on itch.io](https://tenacityworks.itch.io/wavebreaker)** — browser uploads and Windows releases may contain different update sets; see each build’s notes.
 
-## Recent development updates · 1 December 2026
+## Carmilla development playtest - 3 December 2026
+
+**[Download the Carmilla Windows playtest](https://github.com/Tenacity-Works/Wavebreaker/releases/download/v0.1.2/Wavebreaker-Windows-Carmilla-Playtest.zip)** - extract all files and launch `Wavebreaker.exe`. This development ZIP is attached to the existing v0.1.2 entry. No new release or tag was created; the original v0.1.2 ZIP remains available.
+
+- **Carmilla**, the ninth champion: bite lifesteal, Eternal Hunger, five exclusive runes and an evolving, body-centered Court of the Blood Moon. Her bats flap and fly independently inside the translucent ultimate.
+- Bite overhealing evolves her court at 10 / 30 / 60 / 120 max-health bars. Final evolution deals 200% Damage/s and causes enemies inside to take 10% more damage.
+- **Infernal Mountains** now has boiling pools, rolling bubbles, surging lava jets and falling droplets; lava-stream endings have natural cooled banks.
+- Validation: 63 Carmilla combat assertions, 13 flying-bat checks and 11 volcano-motion checks passed. Windows build and ZIP integrity passed; no full regression or native gameplay retest.
+- SHA-256: `18ffa30fa3f046925a4e4866fd1c21e977828bb143066e4dbedab2d9fb58eb83`. The itch.io browser upload has not been refreshed.
+
+### Previous development updates · 1 December 2026
 
 - Court regular ranged enemies fire every **4 seconds**; Forest shamans fire **5 projectiles every 4 seconds**. Both pause their firing cooldowns outside camera view. Boss patterns are unchanged.
 - **Infernal Mountains** adds a sixth stage with lava streams, geysers, burnt trees, and magma enemies.
@@ -26,7 +36,7 @@
 - Five Hypothermia orbs for Cyrene, 0.20 Mana per Frostbite with Rime Conduit, and Radiant Presence ticks every 0.25 seconds.
 - Smoother magnet XP collection, gentler Tier II prices, +7.5 Common Damage upgrades, and Tab stats during level-up and rune choices.
 
-These describe development changes; a new download is available only once it is published under Releases.
+The Carmilla development ZIP above includes these changes. Numbered releases and the separately uploaded itch.io browser version may contain older update sets.
 
 ## Default controls
 

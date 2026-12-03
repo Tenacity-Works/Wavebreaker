@@ -2,7 +2,7 @@
 // EASY EDIT CONFIGURATION — Update any download, itch.io, or feedback URLs here!
 // ============================================================================
 const SITE_LINKS = {
-  windowsDownload: "https://github.com/Tenacity-Works/Wavebreaker/releases/latest",
+  windowsDownload: "https://github.com/Tenacity-Works/Wavebreaker/releases/download/v0.1.2/Wavebreaker-Windows-Carmilla-Playtest.zip",
   githubRepo: "https://github.com/Tenacity-Works/Wavebreaker",
   itchPage: "https://tenacityworks.itch.io/wavebreaker",
 };

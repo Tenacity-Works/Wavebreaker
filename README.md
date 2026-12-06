@@ -1,6 +1,6 @@
 # Wavebreaker
 
-**A fantasy action-survival roguelite by TenacityWorks.** Nine champions, forty-five signature runes, and six 15-minute stages—from Court of the Prince to the volcanic Infernal Mountains.
+**A fantasy action-survival roguelite by TenacityWorks.** Nine champions, forty-five signature runes, and eight 15-minute stages—from Court of the Prince to the final battlefield of The Pantheon.
 
 ## Play
 
@@ -8,7 +8,19 @@
 - **[Windows downloads and release notes](https://github.com/Tenacity-Works/Wavebreaker/releases/latest)** — download the playable ZIP, extract all files, and launch `Wavebreaker.exe`. No Unity installation required.
 - **[Play in your browser on itch.io](https://tenacityworks.itch.io/wavebreaker)** — browser uploads and Windows releases may contain different update sets; see each build’s notes.
 
-## Carmilla development playtest - 3 December 2026
+## Latest development build — 6 December 2026
+
+**[Download the latest Windows playtest](https://github.com/Tenacity-Works/Wavebreaker/releases/download/v0.1.2/Wavebreaker-Windows-Development-2026-12-06.zip)** — extract all files and launch `Wavebreaker.exe`. This is an additional download on the existing v0.1.2 entry; no new release or tag was created.
+
+- **Eight stages**, including The Mansion and the final, hardest stage, The Pantheon, with additional miniboss pressure.
+- Base movement speed: **2.7 units/s**, or **3 units/s for Chiori**.
+- Bomb, magnet and ice cream pickups are **25% smaller** and expire after **30 seconds of gameplay**.
+- Court trees, rocks and ruins have grounded collision footprints for players and enemies, while archway openings stay clear.
+- Health Regen upgrades: **0.10 / 0.125 / 0.15 / 0.20 HP/s** at Common / Rare / Epic / Mythical rarity.
+- Validation: 271 offline collision assertions and four regen scaling checks passed; Windows compilation/build and ZIP integrity passed. Native gameplay and the full regression suite were not rerun. The itch.io browser upload is unchanged.
+- ZIP SHA-256: `62a9d72771e996e7d3b0f0224a859a6685e4063c800672e32a4c0a5517aeaf23`.
+
+## Previous Carmilla development playtest - 3 December 2026
 
 **[Download the Carmilla Windows playtest](https://github.com/Tenacity-Works/Wavebreaker/releases/download/v0.1.2/Wavebreaker-Windows-Carmilla-Playtest.zip)** - extract all files and launch `Wavebreaker.exe`. This development ZIP is attached to the existing v0.1.2 entry. No new release or tag was created; the original v0.1.2 ZIP remains available.
 
@@ -36,7 +48,7 @@
 - Five Hypothermia orbs for Cyrene, 0.20 Mana per Frostbite with Rime Conduit, and Radiant Presence ticks every 0.25 seconds.
 - Smoother magnet XP collection, gentler Tier II prices, +7.5 Common Damage upgrades, and Tab stats during level-up and rune choices.
 
-The Carmilla development ZIP above includes these changes. Numbered releases and the separately uploaded itch.io browser version may contain older update sets.
+The latest development ZIP above includes these changes. Numbered releases and the separately uploaded itch.io browser version may contain older update sets.
 
 ## Default controls
 

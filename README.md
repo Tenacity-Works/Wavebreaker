@@ -10,15 +10,17 @@
 
 ## Latest development build — 6 December 2026
 
-**[Download the latest Windows playtest](https://github.com/Tenacity-Works/Wavebreaker/releases/download/v0.1.2/Wavebreaker-Windows-Development-2026-12-06.zip)** — extract all files and launch `Wavebreaker.exe`. This is an additional download on the existing v0.1.2 entry; no new release or tag was created.
+**[Download the latest Windows playtest](https://github.com/Tenacity-Works/Wavebreaker/releases/download/v0.1.2/Wavebreaker-Windows-Playtest-2026-12-06.zip)** — extract all files and launch `Wavebreaker.exe`. This is an additional download on the existing v0.1.2 entry; no new release or tag is created.
 
-- **Eight stages**, including The Mansion and the final, hardest stage, The Pantheon, with additional miniboss pressure.
-- Base movement speed: **2.7 units/s**, or **3 units/s for Chiori**.
-- Bomb, magnet and ice cream pickups are **25% smaller** and expire after **30 seconds of gameplay**.
-- Court trees, rocks and ruins have grounded collision footprints for players and enemies, while archway openings stay clear.
-- Health Regen upgrades: **0.10 / 0.125 / 0.15 / 0.20 HP/s** at Common / Rare / Epic / Mythical rarity.
-- Validation: 271 offline collision assertions and four regen scaling checks passed; Windows compilation/build and ZIP integrity passed. Native gameplay and the full regression suite were not rerun. The itch.io browser upload is unchanged.
-- ZIP SHA-256: `62a9d72771e996e7d3b0f0224a859a6685e4063c800672e32a4c0a5517aeaf23`.
+- **Four-frame walking footwork** for all nine champions, with unchanged hitboxes and upper bodies. Chiori dash/blink and Caraxx spin retain their own animation.
+- **God Mode in Main Menu → Options** unlocks all eight stages and every power-up tier, and supplies enough gold to buy every character and upgrade. Test purchases and progress are separate; switching off returns normal progression. Combat rules remain normal, so playtesters can give meaningful difficulty feedback.
+- **Carmilla Blood Essence:** fixed cumulative evolution milestones of **2,000 / 6,000 / 12,000 / 24,000**. Bite overhealing earns up to **12 Essence**, or **16 with awakened Insatiable Fangs**, before Royal Appetite. Fangs preserves health percentage when max HP grows, with no extra healing rewards.
+- **Auren Whiteout** has a circular frost explosion matching its actual damage radius. **Runeforged** typography covers menus, HUD and combat text. Thin enemy outlines improve readability.
+- Base mana gain: **0.40 per kill**, **1.4 per second**. Mana Gain level-ups: **9% / 11.25% / 13.5% / 18%** across the four rarities. Early-stage ordinary gold chance: **5%**; guaranteed elite/boss drops and late-stage drops are unchanged.
+- Base movement speed: **3 units/s**, or **3.2 for Chiori**. Pickups remain 25% smaller and expire after 30 seconds; Common Health Regen remains 0.10 HP/s.
+- **Boss-gated victory:** survive 15 minutes and defeat the final boss. A living boss triggers punishing overtime. Updated enemy growth, spawn pressure and crowd caps apply across all eight stages.
+- Focused Unity rendering, progression and save-isolation checks passed. Full regression, native long-session horde performance and WebGL were not retested. The itch.io browser upload is unchanged.
+- ZIP SHA-256: `7abecbff07aca2dfa9a79c27faadcf376d153ef72d531366edc8c4395edbc5d2`.
 
 ## Previous Carmilla development playtest - 3 December 2026
 

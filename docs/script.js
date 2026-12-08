@@ -2,7 +2,7 @@
 // EASY EDIT CONFIGURATION — Update any download, itch.io, or feedback URLs here!
 // ============================================================================
 const SITE_LINKS = {
-  windowsDownload: "https://github.com/Tenacity-Works/Wavebreaker/releases/download/v0.1.2/Wavebreaker-Windows-Playtest-2026-12-06.zip",
+  windowsDownload: "https://github.com/Tenacity-Works/Wavebreaker/releases/download/v0.1.3/Wavebreaker-Windows-v0.1.3.zip",
   githubRepo: "https://github.com/Tenacity-Works/Wavebreaker",
   itchPage: "https://tenacityworks.itch.io/wavebreaker",
 };
@@ -153,13 +153,13 @@ const CHAMPIONS = [
     passiveName: "Static Shock",
     passiveDesc: "Hold attack to channel continuous lightning that chains at 66% damage to 2 nearby enemies (+1 target per +50% Area).",
     ultName: "God of Lightning (10s)",
-    ultDesc: "Gain +25% movement speed. Each held lightning tick compounds damage by 3%, capped at +45% total ramp damage. Releasing resets the ramp.",
+    ultDesc: "Gain +25% movement speed. The first ultimate tick deals normal damage; subsequent held ticks compound by 4%, capped at +60% total ramp damage. Releasing resets the ramp.",
     runes: [
       { name: "Storm Conductor", base: "Static Shock's secondary hits deal 85% damage instead of 66%.", awaken: "primary and chained lightning hits stun enemies for 1.5s, with a separate 5s cooldown per enemy." },
       { name: "Overcharge", base: "Remove the 40% movement penalty while channeling, in base and ultimate forms.", awaken: "gain +10% movement speed, and lightning hits apply 10% slow for 2s, refreshing on hit." },
       { name: "Thunderclap", base: "Lightning kills cause a small electrical explosion dealing 50% of a primary tick's damage. Explosions cannot trigger more explosions.", awaken: "every tenth primary hit also explodes if the target survives." },
       { name: "Living Circuit", base: "Take 15% less damage while channeling lightning.", awaken: "reduction increases to 25%, and every twenty primary hits restore 1% of maximum health." },
-      { name: "Endless Tempest", base: "God of Lightning lasts 30% longer.", awaken: "each ultimate tick ramps damage by 4% instead of 3% (still capped at +45%), and releasing preserves the ramp for 1s." }
+      { name: "Endless Tempest", base: "God of Lightning lasts 30% longer.", awaken: "the same 4%-per-tick ramp and +60% cap apply, and releasing preserves the ramp for 1s." }
     ]
   },
   {
@@ -175,11 +175,11 @@ const CHAMPIONS = [
     passiveName: "Swift as the Wind",
     passiveDesc: "Sweep a 200-degree sector toward the cursor, centered on Chiori’s body. Right-click to dash toward the cursor (3s cooldown); orbiting petals signal dash readiness.",
     ultName: "Final Slash (Instant)",
-    ultDesc: "Blink up to 10 units toward your cursor, dealing 350% basic attack damage along the path. Gain protection during the ultimate and briefly afterward; collected XP is awarded after the dash effect finishes.",
+    ultDesc: "Blink up to 10 units toward your cursor, dealing 350% basic attack damage along the path. Pass through obstacles and gain protection during the ultimate and for 1.25s after the blink; collected XP is awarded after the dash effect finishes.",
     runes: [
-      { name: "Tailwind", base: "Every dash fires 3 ninja stars toward the nearest enemies, each dealing 70% basic attack damage.", awaken: "Swift as the Wind cooldown decreases from 3s to 2s." },
-      { name: "Iaijutsu", base: "After a normal dash, your next basic attack within 2s deals +45% damage.", awaken: "this empowered attack also has +25% radius." },
-      { name: "Petalwake", base: "Normal dashes leave a 2s petal trail dealing 30% basic attack damage per second. Overlapping trails do not stack.", awaken: "trails last 3s and slow enemies by 25%." },
+      { name: "Tailwind", base: "Every dash fires 3 ninja stars toward the nearest enemies, each dealing 100% basic attack damage.", awaken: "Swift as the Wind cooldown decreases from 3s to 2s." },
+      { name: "Iaijutsu", base: "For 3s after a normal dash completes, basic attacks deal +45% damage and heal for 5% of actual damage dealt.", awaken: "empowered attacks also have +25% radius during the same 3s window." },
+      { name: "Petalwake", base: "Normal dashes leave a 2s petal trail dealing 45% basic attack damage per second. Overlapping trails do not stack.", awaken: "trails last 3s and slow enemies by 25%." },
       { name: "Windguard", base: "Normal dashes grant 15% damage reduction for 2s.", awaken: "reduction increases to 25%, and dashing heals 3% maximum health (6s heal cooldown)." },
       { name: "Echo of the Final Slash", base: "Final Slash strikes a 30% wider path.", awaken: "the same path is struck again after 1s for 50% ultimate damage, without moving Chiori." }
     ]

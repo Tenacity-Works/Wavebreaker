@@ -8,7 +8,21 @@
 - **[Windows downloads and release notes](https://github.com/Tenacity-Works/Wavebreaker/releases/latest)** — download the playable ZIP, extract all files, and launch `Wavebreaker.exe`. No Unity installation required.
 - **[Play in your browser on itch.io](https://tenacityworks.itch.io/wavebreaker)** — browser uploads and Windows releases may contain different update sets; see each build’s notes.
 
-## Latest development build — 6 December 2026
+## Latest release — v0.1.3 · 8 December 2026
+
+**[Download Wavebreaker-Windows-v0.1.3.zip](https://github.com/Tenacity-Works/Wavebreaker/releases/download/v0.1.3/Wavebreaker-Windows-v0.1.3.zip)** — extract all files and launch `Wavebreaker.exe`. [Release notes and checksums](https://github.com/Tenacity-Works/Wavebreaker/releases/tag/v0.1.3).
+
+- **Eight realms renewed:** sharper gameplay-scale terrain across every stage, preserving obstacles and hitboxes. Repaired Court ruins, Frostpalm roads, Sanctum's center and all seven Mansion carpet runners.
+- **Flowing environments:** Sanctum fountains and expanded, seamlessly connected Infernal lava branches with basalt endings.
+- **Chiori — Iaijutsu:** +45% basic attack damage for three seconds after a normal dash, with 5% actual-damage lifesteal and green healing numbers.
+- **Carmilla:** centered portrait, a clearer ultimate on bright terrain and four base damage per quarter-second tick before upgrades; evolved damage scales with this reduction.
+- **Danny:** normal first ultimate tick, then 4% compounding per tick up to +60%.
+- Includes Carmilla, The Mansion, The Pantheon, shared walking, isolated God Mode test progression, fixed Blood Essence requirements, Runeforged text, enemy outlines and boss-gated overtime from the earlier development playtests.
+- Windows build, native version/title/materials and preference-restoration checks passed. ZIP integrity and checksums accompany the release. Full regression, long-session performance and WebGL were not retested; the itch.io browser upload is unchanged.
+
+Windows ZIP SHA-256: `ed7a7ca7fafcca17e083751a7a6c2a8ed6071959134b9bb2fe53793afe3bf2f6`
+
+## Previous development build — 6 December 2026
 
 **[Download the latest Windows playtest](https://github.com/Tenacity-Works/Wavebreaker/releases/download/v0.1.2/Wavebreaker-Windows-Playtest-2026-12-06.zip)** — extract all files and launch `Wavebreaker.exe`. This is an additional download on the existing v0.1.2 entry; no new release or tag is created.
 
